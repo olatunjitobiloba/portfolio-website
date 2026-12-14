@@ -6,9 +6,9 @@ export const projects: Project[] = [
     title: "Loan Prediction API (v7.0)",
     category: "ML Inference API & Serving",
     description:
-      "Loan approval prediction API with explainable results serving Random Forest loan qualification decisions with 88.62% accuracy and 31 automated tests passing.",
+      "Loan approval prediction API with explainable results serving a scikit-learn Pipeline with 79.8% 5-fold CV accuracy (69.1% baseline) and 41 automated tests passing.",
     status: "Live",
-    metrics: "88.62% Accuracy · 31 Tests Passing · 4 Models Compared",
+    metrics: "79.8% 5-Fold CV · 69.1% Baseline · 41 Tests Passing",
     tags: ["Flask", "scikit-learn", "pytest", "Docker", "Render"],
     image: "/images/loan-api.png",
     links: {

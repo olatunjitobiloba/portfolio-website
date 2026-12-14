@@ -20,7 +20,7 @@ export function BentoGrid({ className }: BentoGridProps) {
     title: "Loan Prediction API (v7.0)",
     category: "ML Inference API & Serving",
     description:
-      "Loan approval prediction API with explainable results serving Random Forest loan qualification decisions with 88.62% accuracy and 31 automated tests passing.",
+      "Loan approval prediction API with explainable results serving a scikit-learn Pipeline with 79.8% 5-fold CV accuracy (69.1% baseline) and 41 automated tests passing.",
     status: "Live" as const,
     image: "/images/loan-api.png",
     tags: ["Flask", "scikit-learn", "pytest", "Docker", "Render"],
